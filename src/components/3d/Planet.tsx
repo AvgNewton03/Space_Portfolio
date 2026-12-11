@@ -107,8 +107,12 @@ export function Planet({ project }: PlanetProps) {
 
         {/* Hover Tooltip (HTML Overlay) */}
         {hovered && !isSelected && isProjectsView && (
-          <Html distanceFactor={15} center zIndexRange={[100, 0]}>
-            <div className="px-3 py-1.5 bg-black/80 backdrop-blur-md border border-white/20 rounded-full text-white text-xs font-medium tracking-wider whitespace-nowrap pointer-events-none transform -translate-y-8">
+          <Html
+            position={[0, project.planetSize + 0.8, 0]}
+            center
+            zIndexRange={[100, 0]}
+          >
+            <div className="px-3.5 py-1.5 bg-black/85 backdrop-blur-md border border-white/25 rounded-full text-white text-sm font-medium tracking-wide whitespace-nowrap pointer-events-none shadow-lg">
               {project.name}
             </div>
           </Html>
